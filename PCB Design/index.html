@@ -1,117 +1,73 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="nofollow">
-  <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304DataSheetTemplate/PCB%20Design/">
-  <link rel="prev" href="../05-Power-Budget/Power-Budget/">
-  <link rel="next" href="../Hardware%20V2.0/">
-  <link rel="icon" href="../static/logo304.png">
   <title>PCB Design - EGR 304 Data Sheet Template</title>
-  <link rel="stylesheet" href="../assets/stylesheets/main.66ac8b77.min.css">
-  <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
-  <link rel="stylesheet" href="../stylesheets/extra.css">
-  <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+  <style>
+    :root { --blue:#1671b8; --text:#253238; --line:#d8e1e8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,sans-serif; color:var(--text); background:#f7f9fa; }
+    header { background:var(--blue); color:white; height:56px; display:flex; align-items:center; padding:0 24px; font-size:20px; font-weight:700; }
+    nav.tabs { background:#fff; border-bottom:1px solid var(--line); padding:0 16px; display:flex; gap:4px; overflow-x:auto; }
+    nav.tabs a { color:#40515a; text-decoration:none; padding:14px 10px; white-space:nowrap; }
+    nav.tabs a.active { color:var(--blue); border-bottom:3px solid var(--blue); }
+    main { max-width:1000px; margin:0 auto; background:white; min-height:calc(100vh - 110px); padding:32px 48px 60px; }
+    h1 { font-size:36px; font-weight:400; margin:0 0 20px; }
+    h2 { margin-top:32px; }
+    img { display:block; max-width:100%; height:auto; margin:12px 0; }
+    footer { border-top:1px solid var(--line); display:flex; justify-content:space-between; padding:18px 32px; background:#fff; }
+    footer a { color:var(--blue); text-decoration:none; font-weight:700; }
+    @media (max-width:700px) { main { padding:24px 20px 50px; } h1 { font-size:30px; } }
+  </style>
 </head>
-<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
-  <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
-  <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-  <label class="md-overlay" for="__drawer"></label>
-  <div data-md-component="announce"></div>
-  <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
-    <nav class="md-header__inner md-grid" aria-label="Header">
-      <a href=".." class="md-header__button md-logo"><img src="../static/logo304.svg" alt="logo"></a>
-      <div class="md-header__title"><div class="md-header__ellipsis"><div class="md-header__topic"><span class="md-ellipsis">EGR 304 Data Sheet Template</span></div><div class="md-header__topic"><span class="md-ellipsis">PCB Design</span></div></div></div>
-    </nav>
-  </header>
-  <nav class="md-tabs" aria-label="Tabs">
-    <div class="md-grid"><ul class="md-tabs__list">
-      <li class="md-tabs__item"><a href="../" class="md-tabs__link">Welcome</a></li>
-      <li class="md-tabs__item"><a href="../04-Schematic/schematic/" class="md-tabs__link">04 Schematic</a></li>
-      <li class="md-tabs__item"><a href="../05-Power-Budget/Power-Budget/" class="md-tabs__link">05 Power Budget</a></li>
-      <li class="md-tabs__item md-tabs__item--active"><a href="./" class="md-tabs__link">PCB Design</a></li>
-      <li class="md-tabs__item"><a href="../Hardware%20V2.0/" class="md-tabs__link">Hardware V2.0</a></li>
-      <li class="md-tabs__item"><a href="../Resources/" class="md-tabs__link">Resources</a></li>
-      <li class="md-tabs__item"><a href="../Appendix/" class="md-tabs__link">Appendix</a></li>
-    </ul></div>
+<body>
+  <header>EGR 304 Data Sheet Template</header>
+  <nav class="tabs" aria-label="Site pages">
+    <a href="../">Welcome</a>
+    <a href="../04-Schematic/schematic/">04 Schematic</a>
+    <a href="../05-Power-Budget/Power-Budget/">05 Power Budget</a>
+    <a href="./" class="active">PCB Design</a>
+    <a href="../Hardware%20V2.0/">Hardware V2.0</a>
+    <a href="../Resources/">Resources</a>
+    <a href="../Appendix/">Appendix</a>
   </nav>
-  <div class="md-container" data-md-component="container"><main class="md-main" data-md-component="main"><div class="md-main__inner md-grid">
-    <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation"><div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">
-      <nav class="md-nav md-nav--primary" aria-label="Navigation">
-        <label class="md-nav__title"><a href=".." class="md-nav__button md-logo"><img src="../static/logo304.svg" alt="logo"></a>EGR 304 Data Sheet Template</label>
-        <ul class="md-nav__list">
-          <li class="md-nav__item"><a href=".." class="md-nav__link">Welcome</a></li>
-          <li class="md-nav__item"><a href="../04-Schematic/schematic/" class="md-nav__link">04 Schematic</a></li>
-          <li class="md-nav__item"><a href="../05-Power-Budget/Power-Budget/" class="md-nav__link">05 Power Budget</a></li>
-          <li class="md-nav__item md-nav__item--active"><a href="./" class="md-nav__link md-nav__link--active">PCB Design</a></li>
-          <li class="md-nav__item"><a href="../Hardware%20V2.0/" class="md-nav__link">Hardware V2.0</a></li>
-          <li class="md-nav__item"><a href="../Resources/" class="md-nav__link">Resources</a></li>
-          <li class="md-nav__item"><a href="../Appendix/" class="md-nav__link">Appendix</a></li>
-        </ul>
-      </nav>
-    </div></div></div>
-    <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc"><div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">
-      <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-        <label class="md-nav__title">Table of contents</label>
-        <ul class="md-nav__list">
-          <li class="md-nav__item"><a href="#physical-pcb" class="md-nav__link">Physical PCB</a></li>
-          <li class="md-nav__item"><a href="#ecad-pcb" class="md-nav__link">KiCad PCB Images</a></li>
-          <li class="md-nav__item"><a href="#downloads" class="md-nav__link">Downloads</a></li>
-        </ul>
-      </nav>
-    </div></div></div>
-    <div class="md-content" data-md-component="content"><article class="md-content__inner md-typeset">
-      <h1>PCB Design</h1>
+  <main>
+    <h1>PCB Design</h1>
 
-      <h2 id="physical-pcb">Physical PCB</h2>
-      <p><strong>Blank PCB - Front</strong></p>
-      <p><img src="blank-pcb-front.jpg" alt="Blank PCB front"></p>
-      <p><strong>Figure 01:</strong> Blank PCB front before population.</p>
+    <h2>Physical PCB</h2>
+    <p><strong>Blank PCB - Front</strong></p>
+    <img src="blank-pcb-front.jpg" alt="Blank PCB front">
+    <p><strong>Figure 01:</strong> Blank PCB front before population.</p>
 
-      <p><strong>Blank PCB - Back</strong></p>
-      <p><img src="blank-pcb-back.jpg" alt="Blank PCB back"></p>
-      <p><strong>Figure 02:</strong> Blank PCB back before population.</p>
+    <p><strong>Blank PCB - Back</strong></p>
+    <img src="blank-pcb-back.jpg" alt="Blank PCB back">
+    <p><strong>Figure 02:</strong> Blank PCB back before population.</p>
 
-      <p><strong>Final PCB - Front</strong></p>
-      <p><img src="final-pcb-front.jpg" alt="Final populated and tested PCB front"></p>
-      <p><strong>Figure 03:</strong> Final PCB front after soldering and testing.</p>
+    <p><strong>Final PCB - Front</strong></p>
+    <img src="final-pcb-front.jpg" alt="Final populated and tested PCB front">
+    <p><strong>Figure 03:</strong> Final PCB front after soldering and testing.</p>
 
-      <p><strong>Final PCB - Back</strong></p>
-      <p><img src="final-pcb-back.jpg" alt="Final populated and tested PCB back"></p>
-      <p><strong>Figure 04:</strong> Final PCB back after soldering and testing.</p>
+    <p><strong>Final PCB - Back</strong></p>
+    <img src="final-pcb-back.jpg" alt="Final populated and tested PCB back">
+    <p><strong>Figure 04:</strong> Final PCB back after soldering and testing.</p>
 
-      <h2 id="ecad-pcb">KiCad PCB Images</h2>
-      <p><strong>Final ECAD - Front</strong></p>
-      <p><img src="ecad-pcb-front.png" alt="Final ECAD PCB front"></p>
-      <p><strong>Figure 05:</strong> Final PCB front from KICAD with Hardware V2.0 adjustments.</p>
+    <h2>KiCad PCB Images</h2>
+    <p><strong>Final ECAD - Front</strong></p>
+    <img src="ecad-pcb-front.png" alt="Final ECAD PCB front">
+    <p><strong>Figure 05:</strong> Final PCB front from KiCad with Hardware V2.0 adjustments.</p>
 
-      <p><strong>Final ECAD - Back</strong></p>
-      <p><img src="ecad-pcb-back.png" alt="Final ECAD PCB back"></p>
-      <p><strong>Figure 06:</strong> Final PCB back from KICAD with Hardware V2.0 adjustments.</p>
+    <p><strong>Final ECAD - Back</strong></p>
+    <img src="ecad-pcb-back.png" alt="Final ECAD PCB back">
+    <p><strong>Figure 06:</strong> Final PCB back from KiCad with Hardware V2.0 adjustments.</p>
 
-      <h2 id="downloads">Downloads</h2>
-      <p><a href="Current-12-7-ECAD.zip" download><strong>Download final ECAD project</strong></a></p>
-      <p><a href="Current-12-7-GERBER.zip" download><strong>Download Gerber files</strong></a></p>
-    </article></div>
-  </div></main></div>
-  <footer class="md-footer">
-    <nav class="md-footer__inner md-grid" aria-label="Footer">
-      <a href="../05-Power-Budget/Power-Budget/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Power Budget">
-        <div class="md-footer__button md-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
-        </div>
-        <div class="md-footer__title"><span class="md-footer__direction">Previous</span><div class="md-ellipsis">Power Budget</div></div>
-      </a>
-      <a href="../Hardware%20V2.0/" class="md-footer__link md-footer__link--next" aria-label="Next: Hardware V2.0">
-        <div class="md-footer__title"><span class="md-footer__direction">Next</span><div class="md-ellipsis">Hardware V2.0</div></div>
-        <div class="md-footer__button md-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l7.92-7.92L10.5 5.5 16 11H4Z"></path></svg>
-        </div>
-      </a>
-    </nav>
+    <h2>Downloads</h2>
+    <p><a href="Current-12-7-ECAD.zip" download><strong>Download final ECAD project</strong></a></p>
+    <p><a href="Current-12-7-GERBER.zip" download><strong>Download Gerber files</strong></a></p>
+  </main>
+  <footer>
+    <a href="../05-Power-Budget/Power-Budget/">Previous: 05 Power Budget</a>
+    <a href="../Hardware%20V2.0/">Next: Hardware V2.0</a>
   </footer>
-  <script id="__config" type="application/json">{"base":"..","features":["navigation.tabs","navigation.tabs.sticky","toc.follow","navigation.top","navigation.footer"],"search":"../assets/javascripts/workers/search.b8dbb3d2.min.js","translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"}}</script>
-  <script src="../assets/javascripts/bundle.3220b9d7.min.js"></script>
 </body>
 </html>
