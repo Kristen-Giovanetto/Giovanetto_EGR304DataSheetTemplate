@@ -511,9 +511,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#example-block-diagram" class="md-nav__link">
+  <a href="#requirements-mapping" class="md-nav__link">
     <span class="md-ellipsis">
-      Example Block Diagram
+      How the Design Meets Product Requirements
     </span>
   </a>
   
@@ -809,9 +809,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#example-block-diagram" class="md-nav__link">
+  <a href="#requirements-mapping" class="md-nav__link">
     <span class="md-ellipsis">
-      Example Block Diagram
+      How the Design Meets Product Requirements
     </span>
   </a>
   
@@ -843,7 +843,7 @@
   <h1>Individual Block Diagram - Final Design</h1>
 
 <h2 id="overview">Overview</h2>
-<p>Update this overview to describe the final team composition, each subsystem, and how the hardware is physically connected. Explain changes from the initial block diagram and incorporate feedback from the teaching team.</p>
+<p>For my Block Diagram, I'm connected to Ruben and Zainan. This is shown in the connectors 1 and 2. Furthermore, I have my PIC connected to a DC motor in order to complete the task of folding one of the arms of the garment.</p>
 
 <h2 id="final-block-diagram">Final Individual Block Diagram</h2>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../individual-block-diagram.png" data-desc-position="bottom"><img alt="Final individual block diagram" src="../individual-block-diagram.png"></a></p>
@@ -853,10 +853,13 @@
 <table>
 <thead><tr><th>Block diagram element</th><th>Final design function</th><th>Team product requirement supported</th></tr></thead>
 <tbody>
-<tr><td>[Controller / subsystem]</td><td>[Describe the control or processing function]</td><td>[Requirement ID and explanation]</td></tr>
-<tr><td>[Sensor or interface]</td><td>[Describe inputs, outputs, or communication]</td><td>[Requirement ID and explanation]</td></tr>
-<tr><td>[Actuator or load]</td><td>[Describe behavior and power/signal needs]</td><td>[Requirement ID and explanation]</td></tr>
-<tr><td>[Power subsystem]</td><td>[Describe input, regulation, protection, and distribution]</td><td>[Requirement ID and explanation]</td></tr>
+<tr><td>PIC18F57Q43 Curiosity Nano</td><td>Controls the operation and communication of the block diagram elements</td><td>The Nano allows the components to communicate with each other and allows coding to be used for the components.</td></tr>
+<tr><td>FAN8100N</td><td>Allows the DC motor to receive power and control signals.</td><td>The H-Bridge is used to allow the DC motor to be ran at 12V while the rest of the board runs on 5V. The H-Bridge also allows for better communication between the motor and the Nano.</td></tr>
+<tr><td>DC Motor</td><td>The DC motor is connected to the H-bridge and receives power and control signals.</td><td>The motor needs 12V to operate effectively but the Nano can only handle 5V.</td></tr>
+<tr><td>Barrel Jack</td><td>Provides power to the circuit.</td><td>The barrel jack is used to supply power to the entire system, ensuring a stable and reliable power source.</td></tr>
+<tr><td>Forward Button</td><td>Causes the motor to spin forward.</td><td>The forward button allows the user to control the direction of the motor.</td></tr>
+<tr><td>Reverse Button</td><td>Causes the motor to spin in reverse.</td><td>The reverse button allows the user to control the direction of the motor and get back to the starting position.</td></tr>
+
 </tbody>
 </table>
 
