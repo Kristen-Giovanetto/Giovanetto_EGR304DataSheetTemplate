@@ -50,71 +50,46 @@
         <label class="md-nav__title">Table of contents</label>
         <ul class="md-nav__list">
           <li class="md-nav__item"><a href="#overview" class="md-nav__link">Overview</a></li>
-          <li class="md-nav__item"><a href="#final-pcb-images" class="md-nav__link">Physical PCB Images</a></li>
-          <li class="md-nav__item"><a href="#ecad-images" class="md-nav__link">Final ECAD Images</a></li>
-          <li class="md-nav__item"><a href="#pcb-downloads" class="md-nav__link">Downloads</a></li>
-          <li class="md-nav__item"><a href="#board-stackup" class="md-nav__link">Board stackup</a></li>
-          <li class="md-nav__item"><a href="#layout-plan" class="md-nav__link">Layout plan</a></li>
-          <li class="md-nav__item"><a href="#routing-notes" class="md-nav__link">Routing notes</a></li>
-          <li class="md-nav__item"><a href="#manufacturing-review" class="md-nav__link">Manufacturing review</a></li>
-          <li class="md-nav__item"><a href="#validation" class="md-nav__link">Validation</a></li>
+          <li class="md-nav__item"><a href="#physical-pcb" class="md-nav__link">Physical PCB</a></li>
+          <li class="md-nav__item"><a href="#ecad-pcb" class="md-nav__link">ECAD PCB Images</a></li>
+          <li class="md-nav__item"><a href="#downloads" class="md-nav__link">Downloads</a></li>
         </ul>
       </nav>
     </div></div></div>
     <div class="md-content"><article class="md-content__inner md-typeset">
       <h1>PCB Design</h1>
       <h2 id="overview">Overview</h2>
-      <p>Use this page to document the printed circuit board layout for the theoretical Hardware V2.0 revision. Include the design decisions that affect electrical performance, manufacturability, assembly, and testing.</p>
-      <h2 id="board-stackup">Board stackup</h2>
-      <p>Describe the copper-layer count, material, board thickness, finished copper weights, solder mask, silkscreen, and impedance requirements.</p>
-      <p><strong>Figure 01:</strong> Proposed PCB stackup or physical board dimensions.</p>
-      <h2 id="layout-plan">Layout plan</h2>
-      <ul>
-        <li><strong>Power entry:</strong> Position protection, bulk capacitance, regulators, and power-test points near the input connector.</li>
-        <li><strong>Controller:</strong> Place the controller and programming interface for short, direct connections.</li>
-        <li><strong>Actuators and sensors:</strong> Separate noisy loads from sensitive analog and communication circuits where practical.</li>
-        <li><strong>Connectors:</strong> Define the board edge, cable strain relief, connector orientation, and accessibility.</li>
-      </ul>
-      <h2 id="routing-notes">Routing notes</h2>
-      <p>Document power and ground routing, trace widths, copper pours, decoupling placement, differential pairs, sensitive analog traces, thermal reliefs, and return paths.</p>
-      <h2 id="manufacturing-review">Manufacturing review</h2>
-      <p>Record minimum trace and space requirements, drill sizes, component keep-outs, fiducials, polarity markings, panelization, assembly side, and expected part clearances.</p>
-      <h2 id="final-pcb-images">Physical Final PCB Images</h2>
-      <p>Upload four clear photographs of the final manufactured board: the raw front and back before population, and the populated, soldered, and tested front and back. Add a caption explaining what is shown in each image.</p>
-      <p><strong>Front of raw PCB before population:</strong></p>
-      <p><img src="#" alt="Front of raw PCB before population"></p>
-      <p><strong>Figure 01:</strong> Replace this placeholder with the front image of the raw, unpopulated PCB.</p>
-      <p><strong>Back of raw PCB before population:</strong></p>
-      <p><img src="#" alt="Back of raw PCB before population"></p>
-      <p><strong>Figure 02:</strong> Replace this placeholder with the back image of the raw, unpopulated PCB.</p>
-      <p><strong>Front of finalized, populated, soldered, and tested PCB:</strong></p>
-      <p><img src="#" alt="Front of finalized populated PCB"></p>
-      <p><strong>Figure 03:</strong> Replace this placeholder with the front image of the completed PCB after soldering and testing.</p>
-      <p><strong>Back of finalized, populated, soldered, and tested PCB:</strong></p>
-      <p><img src="#" alt="Back of finalized populated PCB"></p>
-      <p><strong>Figure 04:</strong> Replace this placeholder with the back image of the completed PCB after soldering and testing.</p>
+      <p>Final PCB design and fabrication results.</p>
 
-      <h2 id="ecad-images">Final PCB Images from ECAD</h2>
-      <p>Include the final rendered front and back views of the PCB exported directly from the ECAD layout software.</p>
-      <p><strong>Final ECAD front view:</strong></p>
-      <p><img src="#" alt="Final PCB front image exported from ECAD"></p>
-      <p><strong>Figure 05:</strong> Replace this placeholder with the final front PCB rendering from ECAD.</p>
-      <p><strong>Final ECAD back view:</strong></p>
-      <p><img src="#" alt="Final PCB back image exported from ECAD"></p>
-      <p><strong>Figure 06:</strong> Replace this placeholder with the final back PCB rendering from ECAD.</p>
+      <h2 id="physical-pcb">Physical PCB</h2>
+      <p><strong>Raw PCB - Front</strong></p>
+      <p><img src="raw-pcb-front.jpg" alt="Raw PCB front"></p>
+      <p><strong>Figure 01:</strong> Raw PCB before population.</p>
 
-      <h2 id="pcb-downloads">ECAD and Gerber Downloads</h2>
-      <p>Upload these files to this GitHub repository. Do not use a Google Drive or Dropbox link.</p>
+      <p><strong>Raw PCB - Back</strong></p>
+      <p><img src="raw-pcb-back.jpg" alt="Raw PCB back"></p>
+      <p><strong>Figure 02:</strong> Raw PCB before population.</p>
+
+      <p><strong>Final PCB - Front</strong></p>
+      <p><img src="final-pcb-front.jpg" alt="Final populated and tested PCB front"></p>
+      <p><strong>Figure 03:</strong> Final PCB after soldering and testing.</p>
+
+      <p><strong>Final PCB - Back</strong></p>
+      <p><img src="final-pcb-back.jpg" alt="Final populated and tested PCB back"></p>
+      <p><strong>Figure 04:</strong> Final PCB after soldering and testing.</p>
+
+      <h2 id="ecad-pcb">ECAD PCB Images</h2>
+      <p><strong>Final ECAD - Front</strong></p>
+      <p><img src="#" alt="Final ECAD PCB front"></p>
+      <p><strong>Figure 05:</strong> Final PCB front from ECAD.</p>
+
+      <p><strong>Final ECAD - Back</strong></p>
+      <p><img src="#" alt="Final ECAD PCB back"></p>
+      <p><strong>Figure 06:</strong> Final PCB back from ECAD.</p>
+
+      <h2 id="downloads">Downloads</h2>
       <p><a href="#"><strong>Download final ECAD project (.zip)</strong></a></p>
-      <p><a href="#"><strong>Download Gerber files submitted for the final board (.zip)</strong></a></p>
-
-      <h2 id="validation">Validation</h2>
-      <ol>
-        <li>Run an electrical rules check and complete a schematic-to-layout comparison.</li>
-        <li>Review DRC violations and review exceptions against the component and fabrication requirements.</li>
-        <li>Verify power, ground, signal, and mechanical clearance in the rendered 2D and 3D views.</li>
-        <li>Prepare an assembly and bring-up test plan before fabrication.</li>
-      </ol>
+      <p><a href="#"><strong>Download Gerber files (.zip)</strong></a></p>
     </article></div>
   </div></main></div>
   <script src="../assets/javascripts/bundle.3220b9d7.min.js"></script>
