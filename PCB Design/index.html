@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="nofollow">
+  <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304DataSheetTemplate/05-Power-Budget/PCB%20Design/">
+  <link rel="prev" href="../Hardware%20V2.0/index.html">
+  <link rel="next" href="../../Appendix/index.html">
+  <link rel="icon" href="../../static/logo304.png">
+  <title>PCB Design - EGR 304 Data Sheet Template</title>
+  <link rel="stylesheet" href="../../assets/stylesheets/main.66ac8b77.min.css">
+  <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+  <link rel="stylesheet" href="../../stylesheets/extra.css">
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  <header class="md-header md-header--shadow md-header--lifted">
+    <nav class="md-header__inner md-grid" aria-label="Header">
+      <a href="../.." class="md-header__button md-logo"><img src="../../static/logo304.svg" alt="logo"></a>
+      <div class="md-header__title"><div class="md-header__ellipsis"><div class="md-header__topic"><span class="md-ellipsis">EGR 304 Data Sheet Template</span></div><div class="md-header__topic"><span class="md-ellipsis">PCB Design</span></div></div></div>
+    </nav>
+  </header>
+  <div class="md-container"><main class="md-main"><div class="md-main__inner md-grid">
+    <div class="md-sidebar md-sidebar--primary"><div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">
+      <nav class="md-nav md-nav--primary" aria-label="Navigation">
+        <label class="md-nav__title"><a href="../.." class="md-nav__button md-logo"><img src="../../static/logo304.svg" alt="logo"></a>EGR 304 Data Sheet Template</label>
+        <ul class="md-nav__list">
+          <li class="md-nav__item"><a href="../.." class="md-nav__link">Welcome</a></li>
+          <li class="md-nav__item"><a href="../Power-Budget/index.html" class="md-nav__link">05 Power Budget</a></li>
+          <li class="md-nav__item"><a href="../Hardware%20V2.0/index.html" class="md-nav__link">Hardware V2.0</a></li>
+          <li class="md-nav__item md-nav__item--active"><a href="./index.html" class="md-nav__link md-nav__link--active">PCB Design</a></li>
+          <li class="md-nav__item"><a href="../../Appendix/index.html" class="md-nav__link">Appendix</a></li>
+        </ul>
+      </nav>
+    </div></div></div>
+    <div class="md-sidebar md-sidebar--secondary"><div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">
+      <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+        <label class="md-nav__title">Table of contents</label>
+        <ul class="md-nav__list">
+          <li class="md-nav__item"><a href="#overview" class="md-nav__link">Overview</a></li>
+          <li class="md-nav__item"><a href="#board-stackup" class="md-nav__link">Board stackup</a></li>
+          <li class="md-nav__item"><a href="#layout-plan" class="md-nav__link">Layout plan</a></li>
+          <li class="md-nav__item"><a href="#routing-notes" class="md-nav__link">Routing notes</a></li>
+          <li class="md-nav__item"><a href="#manufacturing-review" class="md-nav__link">Manufacturing review</a></li>
+          <li class="md-nav__item"><a href="#validation" class="md-nav__link">Validation</a></li>
+        </ul>
+      </nav>
+    </div></div></div>
+    <div class="md-content"><article class="md-content__inner md-typeset">
+      <h1>PCB Design</h1>
+      <h2 id="overview">Overview</h2>
+      <p>Use this page to document the printed circuit board layout for the theoretical Hardware V2.0 revision. Include the design decisions that affect electrical performance, manufacturability, assembly, and testing.</p>
+      <h2 id="board-stackup">Board stackup</h2>
+      <p>Describe the copper-layer count, material, board thickness, finished copper weights, solder mask, silkscreen, and impedance requirements.</p>
+      <p><strong>Figure 01:</strong> Proposed PCB stackup or physical board dimensions.</p>
+      <h2 id="layout-plan">Layout plan</h2>
+      <ul>
+        <li><strong>Power entry:</strong> Position protection, bulk capacitance, regulators, and power-test points near the input connector.</li>
+        <li><strong>Controller:</strong> Place the controller and programming interface for short, direct connections.</li>
+        <li><strong>Actuators and sensors:</strong> Separate noisy loads from sensitive analog and communication circuits where practical.</li>
+        <li><strong>Connectors:</strong> Define the board edge, cable strain relief, connector orientation, and accessibility.</li>
+      </ul>
+      <h2 id="routing-notes">Routing notes</h2>
+      <p>Document power and ground routing, trace widths, copper pours, decoupling placement, differential pairs, sensitive analog traces, thermal reliefs, and return paths.</p>
+      <h2 id="manufacturing-review">Manufacturing review</h2>
+      <p>Record minimum trace and space requirements, drill sizes, component keep-outs, fiducials, polarity markings, panelization, assembly side, and expected part clearances.</p>
+      <h2 id="validation">Validation</h2>
+      <ol>
+        <li>Run an electrical rules check and complete a schematic-to-layout comparison.</li>
+        <li>Review DRC violations and review exceptions against the component and fabrication requirements.</li>
+        <li>Verify power, ground, signal, and mechanical clearance in the rendered 2D and 3D views.</li>
+        <li>Prepare an assembly and bring-up test plan before fabrication.</li>
+      </ol>
+    </article></div>
+  </div></main></div>
+  <script src="../../assets/javascripts/bundle.3220b9d7.min.js"></script>
+</body>
+</html>
