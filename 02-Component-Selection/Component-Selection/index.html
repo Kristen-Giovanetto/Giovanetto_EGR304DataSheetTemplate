@@ -923,25 +923,27 @@
 <h2 id="final-component-summary">Final Major Component Summary</h2>
 <p>List final major components only. Do not include passive components, pushbuttons, or other minor supporting parts.</p>
 <table>
-<thead><tr><th>Subsystem</th><th>Selected component</th><th>Manufacturer / part number</th><th>Why it was selected</th><th>Product requirement supported</th></tr></thead>
+<thead><tr><th>Subsystem</th><th>Selected component/Part number</th><th>Manufacturer</th><th>Why it was selected</th><th>Product requirement supported</th></tr></thead>
 <tbody>
-<tr><td>[Controller]</td><td>[Final controller]</td><td>[Manufacturer / part number]</td><td>[Electrical, interface, size, cost, availability, or team requirement]</td><td>[Requirement ID]</td></tr>
-<tr><td>[Actuator]</td><td>[Final actuator]</td><td>[Manufacturer / part number]</td><td>[Performance and interface rationale]</td><td>[Requirement ID]</td></tr>
-<tr><td>[Power]</td><td>[Final regulator or power stage]</td><td>[Manufacturer / part number]</td><td>[Voltage, current, efficiency, or protection rationale]</td><td>[Requirement ID]</td></tr>
+<tr><td>Microcontroller</td><td>PIC18F57Q43 Curiosity Nano</td><td>Microchip Technology</td><td>Team Requirement</td><td>This device is used to allow communication between the components.</td></tr>
+<tr><td>Actuator</td><td>FIT0186</td><td>DFRobot</td><td>Actuator Requirement</td><td>Allows the garment to be folded.</td></tr>
+<tr><td>H-Bridge</td><td>FAN8011N</td><td>Fairchild Semiconductor</td><td>Motor Controller</td><td>Controls the direction and speed of the DC motor without allowing the 12V to go to the Nano.</td></tr>
+<tr><td>Voltage Regulator</td><td>L7805ABV-DG</td><td>STMicroelectronics</td><td>Voltage</td><td>Regulates voltage so the components receive the correct voltage and don't break.</td></tr>
+<tr><td>Wall Power Supply</td><td>WR9HD1000CCP-F(R6B)</td><td>GlobTek</td><td>Power supply requirement</td><td>Using this wall power supply meets the voltage and current requirements for the DC motor.</td></tr>
 </tbody>
 </table>
 
 <h2 id="pinout-table">Microcontroller MCC Configuration / Pinout</h2>
 <table>
-<thead><tr><th>Pin</th><th>Subsystem</th><th>Signal / peripheral</th><th>Direction</th><th>Configuration or role</th></tr></thead>
+<thead><tr><th>Pin</th><th>Subsystem</th><th>Signal/Peripheral</th><th>Direction</th><th>Configuration or role</th></tr></thead>
 <tbody>
-<tr><td>[Pin]</td><td>[Subsystem]</td><td>[Signal]</td><td>[In / out]</td><td>[MCC setting or ESP32 configuration]</td></tr>
-<tr><td>[Pin]</td><td>[Subsystem]</td><td>[Signal]</td><td>[In / out]</td><td>[MCC setting or ESP32 configuration]</td></tr>
+<tr><td>RF3</td>Input<td></td><td>Recieve sensor data</td><td>In</td><td>Connects to Connector 1.</td></tr>
+<tr><td>RF2</td><td>Output</td><td>Send out completion signal</td><td>Out</td><td>Connects to Connector 2.</td></tr>
 </tbody>
 </table>
 
 <h2 id="decision-summary">Final Decision Summary</h2>
-<p>Explain how teaching-team feedback, availability, measured performance, cost, PCB constraints, and software requirements changed the component selections after the initial submission. Explicitly connect the final selections to the product requirements.</p>
+<p>After creating the board and assembling it, there were a lot of problems encountered. This caused a choice to use the supplied Fuse Holders instead of the purchased ones. We also didn't get to the point of having our boards communicate a signal due to multiple complications.</p>
 
 
   
