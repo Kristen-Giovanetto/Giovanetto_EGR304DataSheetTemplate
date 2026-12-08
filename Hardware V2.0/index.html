@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="nofollow">
+  <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304DataSheetTemplate/05-Power-Budget/Hardware%20V2.0/">
+  <link rel="prev" href="../Power-Budget/">
+  <link rel="next" href="../../Appendix/">
+  <link rel="icon" href="../../static/logo304.png">
+  <title>Hardware V2.0 - EGR 304 Data Sheet Template</title>
+  <link rel="stylesheet" href="../../assets/stylesheets/main.66ac8b77.min.css">
+  <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+  <link rel="stylesheet" href="../../stylesheets/extra.css">
+  <script>__md_scope=new URL("../..",location)</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+  <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+  <label class="md-overlay" for="__drawer"></label>
+  <div data-md-component="announce"></div>
+
+  <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+    <nav class="md-header__inner md-grid" aria-label="Header">
+      <a href="../.." title="EGR 304 Data Sheet Template" class="md-header__button md-logo" aria-label="EGR 304 Data Sheet Template">
+        <img src="../../static/logo304.svg" alt="logo">
+      </a>
+      <label class="md-header__button md-icon" for="__drawer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
+      </label>
+      <div class="md-header__title" data-md-component="header-title">
+        <div class="md-header__ellipsis">
+          <div class="md-header__topic"><span class="md-ellipsis">EGR 304 Data Sheet Template</span></div>
+          <div class="md-header__topic"><span class="md-ellipsis">Hardware V2.0</span></div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="md-container" data-md-component="container">
+    <main class="md-main" data-md-component="main">
+      <div class="md-main__inner md-grid">
+        <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+          <div class="md-sidebar__scrollwrap">
+            <div class="md-sidebar__inner">
+              <nav class="md-nav md-nav--primary" aria-label="Navigation">
+                <label class="md-nav__title" for="__drawer">
+                  <a href="../.." title="EGR 304 Data Sheet Template" class="md-nav__button md-logo">
+                    <img src="../../static/logo304.svg" alt="logo">
+                  </a>
+                  EGR 304 Data Sheet Template
+                </label>
+                <ul class="md-nav__list">
+                  <li class="md-nav__item"><a href="../.." class="md-nav__link">Welcome</a></li>
+                  <li class="md-nav__item"><a href="../Power-Budget/" class="md-nav__link">05 Power Budget</a></li>
+                  <li class="md-nav__item md-nav__item--active"><a href="./" class="md-nav__link md-nav__link--active">Hardware V2.0</a></li>
+                  <li class="md-nav__item"><a href="../../Appendix/" class="md-nav__link">Appendix</a></li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+          <div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">
+            <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+              <label class="md-nav__title"><span class="md-nav__icon md-icon"></span>Table of contents</label>
+              <ul class="md-nav__list">
+                <li class="md-nav__item"><a href="#overview" class="md-nav__link"><span class="md-ellipsis">Overview</span></a></li>
+                <li class="md-nav__item"><a href="#board-concept" class="md-nav__link"><span class="md-ellipsis">Board concept</span></a></li>
+                <li class="md-nav__item"><a href="#architecture" class="md-nav__link"><span class="md-ellipsis">Architecture</span></a></li>
+                <li class="md-nav__item"><a href="#components" class="md-nav__link"><span class="md-ellipsis">Components</span></a></li>
+                <li class="md-nav__item"><a href="#design-tradeoffs" class="md-nav__link"><span class="md-ellipsis">Design tradeoffs</span></a></li>
+                <li class="md-nav__item"><a href="#next-steps" class="md-nav__link"><span class="md-ellipsis">Next steps</span></a></li>
+              </ul>
+            </nav>
+          </div></div>
+        </div>
+
+        <div class="md-content" data-md-component="content">
+          <article class="md-content__inner md-typeset">
+            <h1>Hardware V2.0</h1>
+
+            <h2 id="overview">Overview</h2>
+            <p>Use this page to document the theoretical revision of the hardware. Hardware V2.0 should explain what changes from the original board, why those changes are needed, and how the proposed system is expected to work.</p>
+
+            <h2 id="board-concept">Board concept</h2>
+            <p><strong>Purpose:</strong> Describe the system goal and the problem this board is intended to solve.</p>
+            <p><strong>Revision summary:</strong> Summarize the main improvements in V2.0, such as better protection, revised power distribution, different controller interfaces, or increased manufacturability.</p>
+
+            <h2 id="architecture">Architecture</h2>
+            <p>Add a block diagram or schematic excerpt showing the major connections in the theoretical board.</p>
+            <p><strong>Figure 01:</strong> Proposed Hardware V2.0 system architecture.</p>
+
+            <h2 id="components">Components</h2>
+            <ul>
+              <li><strong>Controller:</strong> Identify the microcontroller or processor and explain the revision's processing and I/O needs.</li>
+              <li><strong>Power:</strong> Describe the input source, regulators, protection devices, and expected voltage rails.</li>
+              <li><strong>Interfaces:</strong> List sensors, actuators, communication buses, connectors, and user controls.</li>
+              <li><strong>Supporting circuitry:</strong> Document filtering, programming interfaces, clocks, indicators, and test points.</li>
+            </ul>
+
+            <h2 id="design-tradeoffs">Design tradeoffs</h2>
+            <p>Compare the V2.0 concept with the current hardware. Discuss cost, board size, current capacity, reliability, testability, signal integrity, thermal performance, and ease of assembly.</p>
+
+            <h2 id="next-steps">Next steps</h2>
+            <ol>
+              <li>Validate the power architecture and worst-case current requirements.</li>
+              <li>Complete the revised schematic and critical pin assignments.</li>
+              <li>Review the board layout for routing, grounding, and thermal concerns.</li>
+              <li>Build a test plan for the theoretical board before manufacturing.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../../assets/javascripts/bundle.3220b9d7.min.js"></script>
+  <script src="../../assets/javascripts/lunr/tinyseg.js"></script>
+  <script src="../../assets/javascripts/lunr/wordcut.js"></script>
+  <script src="../../javascripts/mathjax.js"></script>
+</body>
+</html>
